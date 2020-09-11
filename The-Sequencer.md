@@ -44,8 +44,9 @@ Long press : rewind to 1:1.
 **Key 7** : when in submenu mode (play, rec, clear), press this key to go back to normal mode.
 
 
-When the recording is armed for an instrument, you can start the sequencer and play on your keyboard. What you play will be recording and will loop on the number of measures you specified.  
+When the recording is armed for an instrument, you can start the sequencer and play on your keyboard. What you play will be recorded and will loop on the number of measures you specified.  
 All recording overdub what already exists.  
+Stopping the recording while some keys are down will lead to stuck note on.  
 To clear an instrument use the **Clear** button.  
 
 ## The step sequencer
