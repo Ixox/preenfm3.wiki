@@ -42,7 +42,7 @@ Long Press : clear the sequencer memory of the 6 instruments.
 Long press : rewind to 1:1.
 
 **Key 7** : when in submenu mode (play, rec, clear), press this key to go back to normal mode.
-
+In normal mode, access the menu to load existing sequences or save your current one to the SD card.
 
 When the recording is armed for an instrument, you can start the sequencer and play on your keyboard. What you play will be recorded and will loop on the number of measures you specified.  
 All recording overdub what already exists.  
