@@ -6,8 +6,9 @@ If your preenfm3 already has a firmware, then flashing a new version is easy.
 * Press the Menu Key (key 7), while switching one.
 * Select the firmware you want to flash with the + and - Key.
 * Flash by pressing button 1.
+* Reboot
 
-# flash the bootloader
+# Flash the bootloader
 
 If your preenfm3 has never been flashed, you need to flash the bootloader which is a bit more complicated.  
 
@@ -27,7 +28,7 @@ To have your preenfm3 visible in the top left "Available DFU devices" list, you 
 2. Connect the boot0 pins of the preenfm3 with vcc
 3. Plug the preenfm
 
-Then in the "Upgrade or Verify Action" click on Chose, select the pfm3_flash.dfu that you can find here (not yet).
+Then in the "Upgrade or Verify Action" click on Chose, select the pfm3_flash.dfu that you can find here (not yet).  
 And click on Upgrade.
 
 When it's done don't forget to reconnect the Boot0 to GND before turning off and back on your preenfm.
