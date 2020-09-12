@@ -23,32 +23,32 @@ Then every thing must be put into a box.
 So the list is different from what you see on the picture.  
 The following list can be **M2.5** or **M3**
 
-    Hex spacers M/F 20mm * 5
-    Hex spacers F/F 20mm * 4
-    Hex spacers F/F 12mm (10mm + nut on the picture)  * 5.
-    Screws 6mm * 9
+* Hex spacers M/F 20mm * 5
+* Hex spacers F/F 20mm * 4
+* Hex spacers F/F 12mm (10mm + nut on the picture)  * 5.
+* Screws 6mm * 9
 
  
 
 Long leg / stackable headers
 
-    10+ pins for the TFT (can be between 10 and 16)
-    4 pins for the TFT (6 pins works if you remove manually 2 pins)
-    8 pins for the control board
-    5 pins for the control board ((6 pins works if you remove manually 1 pins)
+* 10+ pins for the TFT (can be between 10 and 16)
+* 4 pins for the TFT (6 pins works if you remove manually 2 pins)
+* 8 pins for the control board
+* 5 pins for the control board ((6 pins works if you remove manually 1 pins)
 
 Other headers and jumpers
 
-    2 pins male header  for the USB ground connection
-    2 pins male header for the USB 5v connection
-    2 pins male header for the DCIn 9v connection
-    3 pins male header for the boot0
-    4 Jumpers
+* 2 pins male header  for the USB ground connection
+* 2 pins male header for the USB 5v connection
+* 2 pins male header for the DCIn 9v connection
+* 3 pins male header for the boot0
+* 4 Jumpers
 
 TFT
 
-    2.8" ili9341 TFT (without touch are nicer)
-    Only 9 pins are used on the bottom header of the TFT (No touch)
+* 2.8" ili9341 TFT (without touch are nicer)  
+Only 9 pins are used on the bottom header of the TFT (No touch)
 
  
 
@@ -86,10 +86,10 @@ Here is the BOM of the control surface
 
 ![Control surface BOM](https://github.com/Ixox/preenfm3/wiki/build/20200829_173527.jpg)
 
-    Encoders PEC12R-4220F-N0024 * 6  (PEC12R-4220F-N0012 also work)
-    Switch TL1100F160Q * 13 (12 for he control surface + 1 optional one for the reset button on the back)
-    Any button that fits the encoders
-    e-switch serie 5j *12 (choose your color)
+* Encoders PEC12R-4220F-N0024 * 6  (PEC12R-4220F-N0012 also work)
+* Switch TL1100F160Q * 13 (12 for he control surface + 1 optional one for the reset button on the back)
+* Any knobs that fits the encoders
+* e-switch serie 5j *12 (choose your color)
 
 No particular instruction to solder this components. Just put them on the correct side of the control board.
 
@@ -105,11 +105,11 @@ External connections :
 
 ![External connections](https://github.com/Ixox/preenfm3/wiki/build/20200830_141356.jpg)
 
-    Din 5 PCB mount midi jack * 2(such as this one)
-    Neutrik NRJ4HH * 6 (audio jack)
-    Usb Type B PCB sock (like this)
-    DcIn socket (like this)
-    A regular size SD card (Not on the picture)
+* Din 5 PCB mount midi jack * 2(such as this one)
+* Neutrik NRJ4HH * 6 (audio jack)
+* Usb Type B PCB sock (like this)
+* DcIn socket (like this)
+* A regular size SD card (Not on the picture)
 
  
 
