@@ -20,8 +20,10 @@ Then every thing must be put into a box.
 ![Nuts and screws](https://github.com/Ixox/preenfm3/wiki/build/20200829_172802.jpg)
 
 **Update** : I finaly think it's better to have 5 F/F 12mm spacers and replace the 5 nuts by 5 screws 6mm.  
-So the list is different from what you see on the picture :
+So the list is different from what you see on the picture.  
+The following list can be **M2.5** or **M3**
 
+    Hex spacers M/F 20mm * 5
     Hex spacers F/F 20mm * 4
     Hex spacers F/F 12mm (10mm + nut on the picture)  * 5.
     Screws 6mm * 9
