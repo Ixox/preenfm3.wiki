@@ -21,7 +21,7 @@ I’ll also provide my version of the enclosure for 3D printing.
   * increase the number of voices to 16 with 6 operators FM
   * sample frequency is 48Khz vs 42Khz for the preenfm2.
   * The selected effect is now applied per voice and not for the full instrument
-  * independant instruments
+  * 6 independant instruments
 
 * 240×320 pixels color TFT display for better UI and an oscilloscope.
 
@@ -33,7 +33,7 @@ I’ll also provide my version of the enclosure for 3D printing.
 
 * Mixer section
 
-* Sequencer section realtime and step sequencer
+* Sequencer section : realtime and step sequencer
 
 
 **Why isn't ```<Add your feature here>``` supported ?**
