@@ -1,0 +1,12 @@
+* [FAQ](https://github.com/Ixox/preenfm3/wiki/FAQ)
+* Build
+  * [PCB](https://github.com/Ixox/preenfm3/wiki/Build)
+  * 3D printed case
+* manual
+  * [Quickstart](https://github.com/Ixox/preenfm3/wiki/Quickstart)
+  * [Mixer](https://github.com/Ixox/preenfm3/wiki/The-Mixer)
+  * [Editor](https://github.com/Ixox/preenfm3/wiki/The-Editor)
+  * [Sequencer](https://github.com/Ixox/preenfm3/wiki/The-Sequencer)
+  * [Menu](https://github.com/Ixox/preenfm3/wiki/The-Menu)
+  * SD card
+  
