@@ -1,3 +1,4 @@
+
 **Is preenfm2 still supported ?**
 
 Yes.  
@@ -33,3 +34,12 @@ I’ll also provide my version of the enclosure for 3D printing.
 * Mixer section
 
 * Sequencer section realtime and step sequencer
+
+
+**Why isn't ```<Add your feature here>``` supported ?**
+
+Let's discuss that [on the forum](http://ixox.fr/forum/index.php?board=8.0).  
+But before, keep in mind that : 
+* i develop the preenfm3 during my free time
+* the firmware is open source so everybody can contribute to it ;)
+
