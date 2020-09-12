@@ -1,3 +1,5 @@
+Firmware and bootloader binaries can be downloaded from [the Release section in the github repo](https://github.com/Ixox/preenfm3/releases/).
+
 # Flash the firmware
 
 If your preenfm3 already has a firmware, then flashing a new version is easy.
