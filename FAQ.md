@@ -4,12 +4,13 @@
 Yes.  
 I’ll continue fixing bugs when they’re found and add new features when they’re not to hard to implement, such as the recent second target per row in the modulation matrix.  
 As of september 2020, if you're after a stable and well finished product, you should with the preenfm2.
+The R6 PCB associated to a cheap LCD display can make a very affordable power full FM synth.
 
-**Is it open source ?**
+**Is the preenfm3 fiwmare open source ?**
 
 yes.
 
-**Is it open hardware ?**
+**Is the preenfm3 open hardware ?**
 
 The main PCB is not. I need to sell PCBs to cover the expenses of all the  prototypes i ordered for the preenfm3.
 The control board is open hardware. So you can customize it adding new buttons, leds, encoders, pot etcc.
