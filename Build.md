@@ -30,7 +30,7 @@ The following list can be **M2.5** or **M3**
 
  
 
-Long leg / stackable headers
+Long leg / stackable headers (They sometimes are provided with the PCB)
 
 * 10+ pins for the TFT (can be between 10 and 16)
 * 4 pins for the TFT (6 pins works if you remove manually 2 pins)
