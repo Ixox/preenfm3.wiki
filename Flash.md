@@ -14,9 +14,7 @@ If your preenfm3 already has a firmware, then flashing a new version is easy.
 
 If your preenfm3 has never been flashed, you need to flash the bootloader which is a bit more complicated.  
 
-You may need to flash the memory of the preenfm if it was not done before.
-
-The following need to be done only once. Once the bootloader is flashed, you may boot into it (hold a key while turning on the preenfm2) and flash the firmwares from it.
+The following need to be done only once. 
 
 ## Flash the stm32H7 on Windows
 
