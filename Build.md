@@ -11,6 +11,8 @@ On the control board you'll have to solder encoders, and switches
 
 Then every thing must be put into a box.
 
+More information about the components can be found [in the BOM here](https://docs.google.com/spreadsheets/d/1Xt8gQqbJvMSSZ3lOPazCrE3Qu6qT4qbJweNDEm-yr78/edit#gid=1194200605).
+
  
 
 ## PART 1

@@ -5,10 +5,10 @@ The preenfm3 default control surface has 6 encoders and 12 keys.
 
 
 **Encoders 1-6** : Encoders can can spin continuously in either direction. Use them to modify values that show up on the display.  
-Somtimes their usage is straightforward sometimes it's not such as in the sequencer. You then have to learn what each encoder does.
+Sometimes their usage is straightforward. Sometimes it's not, like in the sequencer where you have to learn what each encoder does.
 
 **Keys 1-6** : those 6 keys are always related to the 6 buttons you see at the bottom of the display.  
-Each key will make the action you read on the corresponding button. A button can have several states such as "Midi" in the mixer, yon can press the same button several time to navigate through the midi modification pages.
+Each key will make the action you read on the corresponding button. A button can have several states such as "Midi" in the mixer, you can press the same button several time to navigate through the midi modification pages.
 
 **Key 7** : this key has different functions.
 The main one is to access the MENU to save your work to the SD card or load from it.  
@@ -26,6 +26,3 @@ In the preset editor, if you hold this key while truning an encoder, the value w
 **Key 11** : press this key to enter the blue editor mode.
 
 **Key 11** : press this key to enter the yellow sequencer mode.
-
-
-

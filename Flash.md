@@ -1,42 +1,32 @@
-Firmware and bootloader binaries can be downloaded from [the Release section in the github repo](https://github.com/Ixox/preenfm3/releases/).
+Firmware and pfm3 bootloader binaries can be downloaded from [the Release section in the github repo](https://github.com/Ixox/preenfm3/releases/).
 
-# Flash the firmware
-
-If your preenfm3 already has a firmware, then flashing a new version is easy.
-
-* Remove the SD card and copy the new firmware on it at the root folder.
-* Press the Menu Key (key 7), while switching one.
-* Select the firmware you want to flash with the + and - Key.
-* Flash by pressing button 1.
-* Reboot
-
-# Flash the bootloader
-
-If your preenfm3 has never been flashed, you need to flash the bootloader which is a bit more complicated.  
-
-You may need to flash the memory of the preenfm if it was not done before.
-
-The following need to be done only once. Once the bootloader is flashed, you may boot into it (hold a key while turning on the preenfm2) and flash the firmwares from it.
-
-## Flash the stm32H7 on Windows
+Flashing the pfm3 bootloader only needs to be done once. 
+So if your preenfm has never been flashed (that's the case if you just receive the PCBs), follow "Flash the pfm3 bootloader".  
+If you already have a working preenfm3, you can directly go to "Flash the pfm3 firmware".
 
 
-The easiest solution on windows is to download [DfuSe](https://www.st.com/en/development-tools/stsw-stm32080.html) from STMicroelectronics. It contains the flash programm and the usb required drivers.
+# Flash the pfm3 bootloader
+
+## Flash on Windows
+
+The easiest solution on windows is to download [DfuSe](https://www.st.com/en/development-tools/stsw-stm32080.html) from STMicroelectronics. It contains the flash programm and the usb required drivers. Follow the installation step, don't skip the driver installation.
 
 ![DfuSe](https://github.com/Ixox/preenfm2/raw/master/flash/dfuse.png)
 
-To have your preenfm3 visible in the top left "Available DFU devices" list, you have to enter bootloader mode.
+You must first have your preenfm3 visible in the top left "Available DFU devices" list.  
+To do so, follow the 3 steps bellow:  
 1. Unplug the preenfm
-2. Connect the boot0 pins of the preenfm3 with vcc
-3. Plug the preenfm
+2. Connect the boot0 pins with vcc on back side of the main PCB.
+3. Plug the preenfm with a USB cable.
 
-Then in the "Upgrade or Verify Action" click on Chose, select the pfm3_flash.dfu that you can find here (not yet).  
+Once you see the "DFU" in the top left corner, go in the "Upgrade or Verify Action" click on Chose, select the **pfm3_VERSION.dfu** that you [cand find here](https://github.com/Ixox/preenfm3/releases/tag/v0.90).
 And click on Upgrade.
+The pfm3_VERSION.dfu contains both pfm3 bootloader and pfm3 firmware and both will be flashed at their correct adress.
 
 When it's done don't forget to reconnect the Boot0 to GND before turning off and back on your preenfm.
 
 
-## Flash the stm32H7 on MacOs or Linux
+## Flash on MacOs or Linux
 
 On those platforms you'll have to use "dfu-util".
 
@@ -58,3 +48,14 @@ Flash the firmware at the adress 0×8020000.  (run install_firmware.cmd from the
 ```
 dfu-util -a0 -d 0×0483:0xdf11 -D p3_0.3.bin -R -s 0×8020000
 ```
+
+# Flash the pfm3 firmware
+
+If your preenfm3 already has a firmware, then flashing a new version is easy.
+
+* Remove the SD card and copy the new firmware on it at the root folder.
+* Press the Menu Key (key 7), while turning one.
+* you should be now in the pfm3 bootloader mode
+* Select the firmware you want to flash with the + and - Key.
+* Flash by pressing button 1.
+* Reboot
