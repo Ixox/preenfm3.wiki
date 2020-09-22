@@ -84,7 +84,7 @@ So you can see immediately how the shape, frequency, ramp, bias and phase affect
 
 ### Modul > Envs
 
-![LFOs](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0013.png)
+![Free envelope](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0013.png)
 
 You have 2 different free envelope to use in the matrix source.  
 The first one is a regular ADSR envelope.  
@@ -92,6 +92,28 @@ The second one is loop-able envelope with the 3 following phases: silence, attac
 
 The shape of the envelope is always drawn as well as the scale (in seconds) in the top right of the oscillator.  
 
+
+### Modul > Steps
+
+![Step sequencers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0014.png)
+
+
+### Modul > Midi
+
+![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0015.png)
+
+
+# Arp/Fx
+
+![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0016.png) | ![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0019.png)
+
+# Perf
+
+![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0018.png)
+
+
+
+# Perf
 
 
 
