@@ -87,10 +87,10 @@ So you can see immediately how the shape, frequency, ramp, bias and phase affect
 ![LFOs](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0013.png)
 
 You have 2 different free envelope to use in the matrix source.  
-The first one is a regular ADSR enveloppe.  
+The first one is a regular ADSR envelope.  
 The second one is loop-able envelope with the 3 following phases: silence, attack, decay. The loop specify where to loop when the end is reached.  
 
-The shape of the enveloppe is always drawn as well as the scale (in seconds) in the top right of the oscillator.  
+The shape of the envelope is always drawn as well as the scale (in seconds) in the top right of the oscillator.  
 
 
 
