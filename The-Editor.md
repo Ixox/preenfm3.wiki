@@ -81,6 +81,8 @@ In the list of modulators you can use as modulation matrix sources you'll find :
 
 The LFOs is always displayed (as a background to the real time oscilloscope) in this page.  
 So you can see immediately how the shape, frequency, ramp, bias and phase affect the waveform.  
+If you want to sync the LFO with external midi clock, you have a selection of Midi clock ratio after frequency 99.9Hz (use the Inst+ button while turning to reach these values quicker).
+
 
 ### Modul > Envs
 
@@ -97,20 +99,75 @@ The shape of the envelope is always drawn as well as the scale (in seconds) in t
 
 ![Step sequencers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0014.png)
 
+Step sequencer can add inner rhythm to your sound.  
+You can for example increase the FM MI synced on a specific tempo.  
+
+Bpm can be selected from 10 to 240. After 24 you'll find the External midi sync ratio.  
+
+Gate specify the ratio between the step value is et and 0. 0.5 means half value / half 0 for each step.  
+Gate is available as the matrix destination and can give interesting result when modulated by a slow LFO1/3 (bias = 0) or modulated by the pitchwheel of your keyboard.  
+
+Then you can use encoder 4 to move the yellow cursor, while encoder 5 will change the value of the yellow bar.  
 
 ### Modul > Midi
 
 ![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0015.png)
 
 
+Those 2 « Midi note» pages allow you to modify some parameter depending on the midi key note entry.
+
+You can select the break (**Brk**) note (or middle note) and the 2 curves that start from this note in both direction.
+Before and After describe the kind of curve you want the respond to follow :
+
+* Flat: 0 for any note
+* +Lin : 1 per step from the break note value.
+* +Lin8 : 8 per step from the break note values
+* +Exp : exponential curve, starts slowly and go up faster as you go further from the break note.
+* -Lin, -Lin8, -Exp : same as the 3 above but with a negative value.
+
+**Simple use case example :**
+1. Stereo panning over the keyboard. Low note on the left, high note on the right : (-Lin, 60, +Lin) that you multiply by **Pan*** in the modulation matrix.
+2. Decrease the IM for high notes to get rid of aliasing. ( Flat, 60, -lin8) that you multiply by IM* in the modulation matrix.
+
+
 # Arp/Fx
 
-![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0016.png) | ![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0019.png)
+## Arp/fx > Arp
+
+Most of the preenfm arpegiator comes from the Mutable Instrument midipal. The following doc also come from there :)  
+Its 8 parameters are split onto the 2 states of the **Arp** button.
+
+![Arpeggiator](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0016.png)
+
+**Clock** : Select an internal or external clock source. When using an external clock source, start, clock and stop MIDI messages must be sent.
+
+**Bpm** : Tempo of the internal clock, in beats per minutes.
+
+**Dire** : Arpeggio direction. The available directions are up, down, up&down, rabdom, chord and others.
+
+**Octav** : Arpeggio range, in octaves.
+
+**Divi** ; Duration of an arpeggio step (the duration of a ‘o’ or blank in the previous chart). The default is /16 – a 16th note per step.
+
+**Dura** : Duration of the notes played by the arpeggiator. The default is /32, a 32th note.
+
+**Ptrn** : Arpeggio rhythmic pattern. After 22, you have 4 pattern that you can edit manually with encoders 4 to move and 5 to change value.
+
+**Latc** : When set to on, releasing the keyboard will not stop the arpeggiator. To stop the arpeggiator, set this latch setting to off. Please note that the sustain pedal of your controller can be used similarity to hold notes.
+
+
+## Arp/fx > Filter
+
+ ![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0019.png)
+
+Select the filter and its 2 parameters.  
+Many of the filters have been added by a user whose git repo is here:  
+https://github.com/pvig/preenfm2  
+You'll find there a description for all the filters.  
 
 # Perf
 
 ![Midi modifiers](https://github.com/Ixox/preenfm3/wiki/images/ed/IMG_0018.png)
-
 
 
 # Perf
