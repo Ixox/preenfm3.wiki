@@ -1,7 +1,7 @@
 * [FAQ](https://github.com/Ixox/preenfm3/wiki/FAQ)
 * Build
   * [PCB](https://github.com/Ixox/preenfm3/wiki/Build)
-  * 3D printed case
+  * [3D printed case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure)
   * [Flash the firmware](https://github.com/Ixox/preenfm3/wiki/Flash)
 * manual
   * [Quickstart](https://github.com/Ixox/preenfm3/wiki/Quickstart)
