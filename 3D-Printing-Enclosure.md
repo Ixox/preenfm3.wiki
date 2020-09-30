@@ -1,6 +1,6 @@
 
 Here is a simple case you can 3D print for your preenfm3.  
-The 3D Fusion project as well as the 2 STL files are available in the git repo.  
+The 3D Fusion project as well as the 2 STL files are available [in the git repo here](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCase).  
 Don't hesitate to edit and customize yours.  
 
 <img src="https://github.com/Ixox/preenfm3/wiki/images/case/pfm3Case.jpg" width="800" />
