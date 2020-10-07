@@ -1,8 +1,9 @@
 Firmware and pfm3 bootloader binaries can be downloaded from [the Release section in the github repo](https://github.com/Ixox/preenfm3/releases/).
 
+If you already have a working preenfm3, you can directly go to [Flash the pfm3 firmware](https://github.com/Ixox/preenfm3/wiki/Flash#flash-the-pfm3-firmware) a the bottom of this page as you only need to flash the firmware and not the bootloader.
+
 Flashing the pfm3 bootloader only needs to be done once. 
 So if your preenfm has never been flashed (that's the case if you just receive the PCBs), follow "Flash the pfm3 bootloader".  
-If you already have a working preenfm3, you can directly go to [Flash the pfm3 firmware](https://github.com/Ixox/preenfm3/wiki/Flash#flash-the-pfm3-firmware) a the bottom of this page.
 
 
 # Flash the pfm3 bootloader
