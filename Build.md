@@ -107,7 +107,7 @@ External connections :
 
 ![External connections](https://github.com/Ixox/preenfm3/wiki/build/20200830_141356.jpg)
 
-* Din 5 PCB mount midi jack * 2(such as this one)
+* Din 5 PCB mount midi jack * 2 (height<20mm see BOM or use a wire cuter)
 * Neutrik NRJ4HH * 6 (audio jack)
 * Usb Type B PCB sock (like this)
 * DcIn socket (like this)
