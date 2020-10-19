@@ -41,13 +41,13 @@ First follow steps 1,2,3 above to enter bootloader mode.
 Then flash the bootloader at the adress 0×8000000. (run install_bootloader.cmd from the firmware zip file or from the current folder)
 
 ```
-dfu-util -a0 -d 0×0483:0xdf11 -D p3_boot_1.01.bin -R -s 0×8000000
+dfu-util -a0 -d 0×0483:0xdf11 -D p3_boot_1.01.bin -s 0x8000000
 ```
 
 Flash the firmware at the adress 0×8020000.  (run install_firmware.cmd from the firmware zip file)
 
 ```
-dfu-util -a0 -d 0×0483:0xdf11 -D p3_0.3.bin -R -s 0×8020000
+dfu-util -a0 -d 0×0483:0xdf11 -D p3_0.3.bin -s 0x8020000
 ```
 
 # Flash the pfm3 firmware
