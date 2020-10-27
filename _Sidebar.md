@@ -9,5 +9,5 @@
   * [Editor](https://github.com/Ixox/preenfm3/wiki/The-Editor)
   * [Sequencer](https://github.com/Ixox/preenfm3/wiki/The-Sequencer)
   * [Menu](https://github.com/Ixox/preenfm3/wiki/The-Menu)
-  * SD card
+  * [SD card](https://github.com/Ixox/preenfm3/wiki/SD-card)
   
