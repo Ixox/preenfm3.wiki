@@ -66,6 +66,8 @@ Light blue are chords in the sequence.
 
 **Encoder 5** : change the cursor size.
 
+**Encoder 6** : select the sequence to assign to the current instrument
+
 You can press up to 5 keys on your midi keyboard for each step. The velocity is also recorded but only the one of the first key you press when several keys are pressed.  
 Each time you release all pressed keys, the notes are recorded at the cursor position and will take the space of the cursor size.  
 After a first sequence is set it's possible to go over existing notes, and insert any new notes at any place.  
