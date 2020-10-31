@@ -20,7 +20,9 @@ To do so, follow the 3 steps bellow:
 2. Connect the boot0 pins with vcc on back side of the main PCB.
 3. Plug the preenfm with a USB cable.
 
-Once you see the "DFU" in the top left corner, go in the "Upgrade or Verify Action" click on Chose, select the **pfm3_VERSION.dfu** that you [cand find here](https://github.com/Ixox/preenfm3/releases/tag/v0.90).
+If you don't see **STM device in DFU mode** in the top left corner, it means you have a problem with the STM driver. Try to reinstall them, drivers can be found in the DfuSe install folder.
+
+Once you see the "STM device in DFU mode" in the top left corner, go in the "Upgrade or Verify Action" click on Chose, select the **pfm3_VERSION.dfu** that you [cand find here](https://github.com/Ixox/preenfm3/releases/tag/v0.90).
 And click on Upgrade.
 The pfm3_VERSION.dfu contains both pfm3 bootloader and pfm3 firmware and both will be flashed at their correct adress.
 
