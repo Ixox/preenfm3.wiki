@@ -5,12 +5,12 @@ This page is also available as a [one page printing friendly pdf](https://github
 
 **Keys :**
 * 1-6: correspond to the 6 buttons at the bottom of the display
-* 7: Menu    
+* **7: Menu**    
 * 8: PreviousInstrument (-)    
 * 9: Next Instrument (+)
-* 10: Mixer    
-* 11: Editor    
-* 12: Sequencer
+* **10: Mixer**   
+* **11: Editor**   
+* **12: Sequencer**
 
 # Mixer 
 
