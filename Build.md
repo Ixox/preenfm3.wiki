@@ -25,12 +25,21 @@ More information about the components can be found [in the BOM here](https://doc
 So the list is different from what you see on the picture.  
 The following list can be **M2.5** or **M3**
 
+For the First [3D printed Case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure) : 
 * Hex spacers M/F 20mm * 5
 * Hex spacers F/F 20mm * 4
 * Hex spacers F/F 12mm (10mm + nut on the picture)  * 5.
 * Screws 6mm * 9
 
- 
+The second [3D printed Case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure) has an angled top surface so the spacers are a bit different : 
+* Hex spacers M/F 15mm * 2
+* Hex spacers M/F 20mm * 2
+* Hex spacers F/F 20mm * 
+* Hex spacers F/F 12mm (10mm + nut on the picture)  * 5.
+* Screws 6mm * 8
+
+Only one of the above is required.  
+Then all the following : 
 
 Long leg / stackable headers (They sometimes are provided with the PCB)
 
@@ -50,7 +59,10 @@ Other headers and jumpers
 TFT
 
 * 2.8" ili9341 TFT (without touch are nicer)  
-Only 9 pins are used on the bottom header of the TFT (No touch)
+It should look like [this](http://www.lcdwiki.com/2.8inch_SPI_Module_ILI9341_SKU:MSP2807).  
+Some other TFT bought from aliexpress have a reported non working SD card reader.  
+I never had any problem from the ones i bought from amazon (search **ILI9341 2.8**)  
+Only 9 pins are used on the bottom header of the TFT (No touch).
 
  
 
