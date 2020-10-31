@@ -49,3 +49,10 @@ Up to 5 midi notes can be inserted at the cursor position/duration
 
 # Menu
 
+Latest buttons you pressed are always available in button6 for quick access.  
+
+**Mixer**> load, save, default  
+**Preset**> load, save, DX7, Randomizer  
+**Seq**> load, save, default  
+**SD**> Create, rename banks  
+**Config** > setting paremeters  
