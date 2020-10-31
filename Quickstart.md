@@ -1,28 +1,51 @@
 
-The preenfm3 default control surface has 6 encoders and 12 keys.
+This page is also available as a [one page printing friendly pdf](https://github.com/Ixox/preenfm3/blob/master/doc/pfm3_qs.pdf).
 
 ![Preenfm3 front panel](https://github.com/ixox/preenfm3/wiki/images/pfm3_front.png)
 
+**Keys :**
+* 1-6: correspond to the 6 buttons at the bottom of the display
+* 7: Menu    
+* 8: PreviousInstrument (-)    
+* 9: Next Instrument (+)
+* 10: Mixer    
+* 11: Editor    
+* 12: Sequencer
 
-**Encoders 1-6** : Encoders can can spin continuously in either direction. Use them to modify values that show up on the display.  
-Sometimes their usage is straightforward. Sometimes it's not, like in the sequencer where you have to learn what each encoder does.
+# Mixer 
 
-**Keys 1-6** : those 6 keys are always related to the 6 buttons you see at the bottom of the display.  
-Each key will make the action you read on the corresponding button. A button can have several states such as "Midi" in the mixer, you can press the same button several time to navigate through the midi modification pages.
+For each of the 6 instruments, you can modify some mixer type parameters such as :  
+Volume, pan, numberof voices, audio output, midi channel, midi split, micro tonal scala parameteres.  
+Global button allows to change global midi value, global tuning, midi thru.  
 
-**Key 7** : this key has different functions.
-The main one is to access the MENU to save your work to the SD card or load from it.  
-It's secondary function is a BACK. From inside the MENU it goes up one level, or when you are in some sub page of the editor press this key to go back to the main editor page.  
-For the last usage keep this key down while you switch on the preenfm3, to access the bootloader. You'll do that when you want to flash a new firmware. 
+# Editor
 
-**Key 8** : clicking this key will change the current instrument to the previous one. This works in the mixer, editor or sequencer mode. That does not work in the menu mode.
-In the preset editor, if you hold this key while turning an encoder, the value will be reset to a default value.
+In the editor you can modify parameters that define the timbre of the current instrument.  
+All parameters are split into one level submenus.  
+**FM**> Engine (FM algo), MI (FM modulation indices), Mix (Volume pan of carrier OP)  
+**OP**> waveform and enveloppe of the 6 operators  
+**Matrix**> source, multiplier and 2 destinations of the 12 matrix rows  
+**Modul**> Matrix source modulator: Lfo, Envs, Stepseq,  midi note modulator  
+**Arp/Fx**> Arpegiatorand filters  
+**Perf**> Performance
 
-**Key 9** : clicking this key will change the current instrument to the next one.
-In the preset editor, if you hold this key while truning an encoder, the value will change 10 times faster.
 
-**Key 10** : press this key to enter the green mixer mode.
+# Sequencer
 
-**Key 11** : press this key to enter the blue editor mode.
+**Enc1** : clock sync (int/ext)     **Enc2**: clockBPM (only for internal clock)     **Enc3**: current instrument change
+### Sequencer page
+**Enc4**: record on/off     **Enc5**: playon/off     **Enc6**: number of bars on current instrument  
+**1**: playon/off toggle mode  /  long press: record on/off togglemode 
+**4**: clean toggle mode / long press clean ALL  
+**3**: go to step page  
+**6**: playpause /  long press: rewind to 0:0
 
-**Key 11** : press this key to enter the yellow sequencer mode.
+### Step page
+**Enc4** : move cursor   **Enc5**: change cursor size    **Enc6**: change sequence number  
+**1**: insert silence at the cursor position/duration   **4**: clean   
+**3**: go to seq page     **6**: playpause /  long press: rewind to 0:0  
+Up to 5 midi notes can be inserted at the cursor position/duration  
+
+
+# Menu
+
