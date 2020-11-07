@@ -21,10 +21,13 @@ To do so, follow the 3 steps bellow:
 The easiest solution is to go to this URL with Google Chrome (does now work with other browsers):  
 https://devanlai.github.io/webdfu/dfu-util/
 
-* Click Connect button : select "STM32 Bootloader"
-* Then select the first interface of the list which contains "Internal Flash /0x08000000"
-* Keep default values and go to "Firmware Download". Click "Choose file" and select your "p3_boot_1_XX.bin" from your computer.
+* Click Connect button : select "DFU in FS Mode"
+* Then select the first interface of the list: "DFU: cfg=1, intf=0, alt=0, name="@Internal Flash /0x08000000/16*128Kg""
+* Keep default values and go to "Firmware Download".
+* Click "Chose file" and select your "p3_boot_1_XX.bin" bootloader file from your computer.
 * Click Download
+
+
 
 Reconnect the Boot0 to GND and turning off and back on your preenfm.
 
@@ -44,6 +47,11 @@ Once you see the "STM device in DFU mode" in the top left corner, go in the "Upg
 And click on Upgrade.
 The pfm3_VERSION.dfu contains both pfm3 bootloader and pfm3 firmware and both will be flashed at their correct address.
 
+Reconnect the Boot0 to GND and turning off and back on your preenfm.
+
+### Last solution
+
+Run the commands from a Windows terminal as described in "Mac and Linux" section just bellow.
 
 ## Flash on MacOs or Linux
 
