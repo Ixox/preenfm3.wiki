@@ -10,23 +10,39 @@ So if your preenfm has never been flashed (that's the case if you just receive t
 
 ## Flash on Windows
 
-The easiest solution on windows is to download [DfuSe](https://www.st.com/en/development-tools/stsw-stm32080.html) from STMicroelectronics. It contains the flash programm and the usb required drivers. Follow the installation step, don't skip the driver installation.
-
-![DfuSe](https://github.com/Ixox/preenfm2/raw/master/flash/dfuse.png)
-
-You must first have your preenfm3 visible in the top left "Available DFU devices" list.  
+You must first have your preenfm3 in [DFU mode](https://en.wikipedia.org/wiki/USB#Device_Firmware_Upgrade).
 To do so, follow the 3 steps bellow:  
 1. Unplug the preenfm
 2. Connect the boot0 pins with vcc on back side of the main PCB.
 3. Plug the preenfm with a USB cable.
 
-If you don't see **STM device in DFU mode** in the top left corner, it means you have a problem with the STM driver. Try to reinstall them, drivers can be found in the DfuSe install folder.
+### WebDfu
+
+The easiest solution is to go to this URL with Google Chrome (does now work with other browsers):  
+https://devanlai.github.io/webdfu/dfu-util/
+
+* Click Connect button : select "STM32 Bootloader"
+* Then select the first interface of the list which contains "Internal Flash /0x08000000"
+* Keep default values and go to "Firmware Download". Click "Choose file" and select your "p3_boot_1_XX.bin" from your computer.
+* Click Download
+
+Reconnect the Boot0 to GND and turning off and back on your preenfm.
+
+### DfuSe
+
+An other solution is to download [DfuSe](https://www.st.com/en/development-tools/stsw-stm32080.html) from STMicroelectronics. 
+It requires its own driver that are very difficult to remove. 
+So try this only if the first solution does not work. 
+Follow the installation step..
+
+<img src="https://github.com/Ixox/preenfm2/raw/master/flash/dfuse.png" width="500" alt="DfuSe" />
+
+If you don't see **STM device in DFU mode** in the top left corner, it means you have a problem with the STM driver.
+Try to reinstall them, drivers can be found in the DfuSe install folder.
 
 Once you see the "STM device in DFU mode" in the top left corner, go in the "Upgrade or Verify Action" click on Chose, select the **pfm3_VERSION.dfu** that you [cand find here](https://github.com/Ixox/preenfm3/releases/tag/v0.90).
 And click on Upgrade.
-The pfm3_VERSION.dfu contains both pfm3 bootloader and pfm3 firmware and both will be flashed at their correct adress.
-
-When it's done don't forget to reconnect the Boot0 to GND before turning off and back on your preenfm.
+The pfm3_VERSION.dfu contains both pfm3 bootloader and pfm3 firmware and both will be flashed at their correct address.
 
 
 ## Flash on MacOs or Linux
