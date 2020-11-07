@@ -21,13 +21,13 @@ To do so, follow the 3 steps bellow:
 The easiest solution is to go to this URL with Google Chrome (does now work with other browsers):  
 https://devanlai.github.io/webdfu/dfu-util/
 
-* Click Connect button : select "DFU in FS Mode"
+* Click then Connect button and select "DFU in FS Mode"
 * Then select the first interface of the list: "DFU: cfg=1, intf=0, alt=0, name="@Internal Flash /0x08000000/16*128Kg""
 * Keep default values and go to "Firmware Download".
 * Click "Chose file" and select your "p3_boot_1_XX.bin" bootloader file from your computer.
 * Click Download
 
-
+<img src="https://github.com/Ixox/preenfm3/wiki/images/pfm3_webdfu.PNG" alt="Web Dfu with Google Chrome" width="600" />
 
 Reconnect the Boot0 to GND and turning off and back on your preenfm.
 
