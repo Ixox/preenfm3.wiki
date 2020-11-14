@@ -96,7 +96,7 @@ For the control board, the need is more subtile. But the long legs help to get a
 
 ## PART 2
 
-Here is the BOM of the control surface
+Here is the BOM of the control surface.
 
 ![Control surface BOM](https://github.com/Ixox/preenfm3/wiki/build/20200829_173527.jpg)
 
@@ -105,7 +105,9 @@ Here is the BOM of the control surface
 * Any knobs that fits the encoders
 * e-switch serie 5j *12 (choose your color)
 
-No particular instruction to solder this components. Just put them on the correct side of the control board.
+No particular instruction to solder this components. Just put them on the correct side of the control board.  
+
+In the center of the control board, there is a blue led that is not wired by default. You have to solder the "led" bridge. Then the led will blink in sync with the sync beat or with any external midi clock.  
 
 Picture of the finished control board :
 
