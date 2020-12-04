@@ -60,11 +60,11 @@ TFT
 
 * 2.8" ili9341 TFT
 It should look like [this](http://www.lcdwiki.com/2.8inch_SPI_Module_ILI9341_SKU:MSP2807).  
-Look the "2.8 TFT SPI 240x320 v1.1" (or v1.2) on the PCB and double check the dimension.
-Some other TFT bought from aliexpress have a reported non working SD card reader and bad dimension.
+Look the "2.8 TFT SPI 240x320 v1.1" (or v1.2) on the PCB and double check the dimension.  
+Some TFT bought on aliexpress have a reported non working SD card reader (bad wiring) and bad dimension.
 I never had any problem from the ones i bought from amazon (search **ILI9341 2.8**)  
-Only 9 pins are used on the bottom header of the TFT (No touch).
-The Touch is not used by the preenfm3. TFT with touch are a bit thicker and a bit less contrast.
+Only 9 pins are used on the bottom header of the TFT (No touch).  
+The Touch is not used by the preenfm3. TFT with touch are a bit thicker and a bit less contrast.  
 But the touch layer makes a good protection.
 
  
