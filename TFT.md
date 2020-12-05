@@ -38,5 +38,5 @@ Then go in the SEQ and start playing the sequence. All level metters starts movi
 Monitor the '0' counter in the top left corner. It counts the number of time the preenfm3 needed to reinit your TFT.  
 Keep it running 30 minutes or 1 hour. And check this number at this end.
 If it's 0, you're good.  
-If it's 1, i you're also good, the TFT reinitialization does not interupt the audio and midi threads. The consequence is the TFT being white during 1 second.  
+If it's 1, you're also good, the TFT reinitialization does not interupt the audio and midi threads. The consequence is the TFT being white during 1 second.  
 Report on the forum if you think you have something wrong in this [thread](https://ixox.fr/forum/index.php?topic=69737.0).
