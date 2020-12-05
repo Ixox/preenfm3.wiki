@@ -18,16 +18,17 @@ The touch layer is not used by the preenfm3, it decreases a bit the contrast, it
 
 The TFT leds are powered by the LED pin.  
 The STM32 has a GPIO connected to this pins to switch it on and off (and optionally adjust lightness). So it's better if your TFT has a Transistor so that the GPIO does not feed directly the LED but only switch on/off the current that comes from VCC.
-For that the PCB must have 2 3 pins components (U1 and Q1 on the picture).  
-U1 is always here and is the 5v->3.3v convertor.  
-Q1 is the transistor, and is better to use in the preenfm3.
+For that the PCB must have two 3-pins components (U1 and Q1 on the picture).  
+* U1 is always here and is the 5v->3.3v convertor.  
+* Q1 is the transistor, and is better to use in the preenfm3.
 
-Those TFT has however some drawbacks.  
-If search the on the web, you'll se ILI9341 has bad reputation.  
+Those TFTs have however some drawbacks.  
+If you search the on the web, you'll see ILI9341 has bad reputation.  
 I think the reason is that it's very unstable and sensitive to all kind of electornic noise. When it crashes the screen stops responding and become white.  
 So in firmware v0.99 i added some code that check every 0.5s the TFT status, and if it fails twice in a row, the TFT is reinitialized.  
 
 # TFT stability test
+
 With firmware v0.99 you can test your TFT stability. 
 
 <img src="TFT/tft-test.jpg" width=400> 
