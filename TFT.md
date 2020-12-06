@@ -10,7 +10,7 @@ This one works very well with the preenfm3. It can be found under different bran
 
 I really wanted to use a widely available and cheap display. In addition this one has a built-in SD card reader which made a perfect candidate.  
 
-So what you can find on ebay/amazon is a set of 3 (or 4) components :
+These displays are actually a set of 3 (or 4) components :
 * The TFT itself (that includes the ILI9341 chip).
 * The red PCB with resistors, capacitors, and a 5v -> 3.3v adapter. There are several different ones available not all equals.
 * The SD Card socket soldered on the PCB.
