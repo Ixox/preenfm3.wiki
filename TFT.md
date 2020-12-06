@@ -48,7 +48,8 @@ With firmware v0.99 you can test your TFT stability.
 
 <img src="TFT/tft-test.jpg" width="400px" /> 
 
-First, copy those default [MIX](https://github.com/Ixox/preenfm3/wiki/TFT/MIX.DFL) and [SEQ](https://github.com/Ixox/preenfm3/wiki/TFT/SEQ.DFL) on your SD (backup yours first).  
+First, on your SD card, backup your 2 default files : the mixer file that is loaded when you turn on your pfm3 (/pfm3/MIX.DFL) and the sequencer one (/pfm3/SEQ.DFL).  
+Then copy those default [MIX](https://github.com/Ixox/preenfm3/wiki/TFT/MIX.DFL) and [SEQ](https://github.com/Ixox/preenfm3/wiki/TFT/SEQ.DFL) on your SD (backup yours first).  
 Turn on your preenfm3 and check in **MENU > Config** that **TFT Reinit** is set to Auto.  
 Then go in the SEQ and start playing the sequence.  
 All level meters start moving. Turn off the sound, it's a TFT benchmark not a sound test ;)  
