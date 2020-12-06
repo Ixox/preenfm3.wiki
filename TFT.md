@@ -16,8 +16,6 @@ So what you can find on ebay/amazon is a set of 3 (or 4) components :
 
 The touch layer is not used by the preenfm3, it decreases a bit the contrast, it adds a welcome protection, and it makes the TFT a bit thicker.  
 
-The TFT leds are powered by the LED pin.  
-The STM32 has a GPIO connected to this pins to switch it on and off (and optionally adjust lightness). So it's better if your TFT has a Transistor so that the GPIO does not feed directly the LED but only switch on/off the current that comes from VCC.
 
 Here are the components that are worth looking for.  
 
@@ -25,10 +23,15 @@ Here are the components that are worth looking for.
 
 * **U1** always here and is the 5v->3.3v convertor.
 * **J1** leave open by default for the preenfm3. It powers the TFT with 5v and U1 is used.
-* **Q1** transistor that makes use of VCC to power the TFT. If not here, the LED pin powers directly the TFT. It's better to have it for the preenfm3.
+* **Q1** transistor that makes use of VCC to power the TFT. 
 * **U2** the touch screen chip. No touch screen : no chip.
 
-Those TFTs have however some drawbacks.  
+**A note on Q1**
+The TFT leds are powered by the LED pin.  
+The STM32 has a GPIO connected to this pins to switch it on and off (and optionally adjust lightness). So it's better if your TFT has a Transistor so that the GPIO does not feed directly the LED but only switch on/off the current that comes from VCC.
+
+
+**Those TFTs have however some drawbacks**
 If you search the on the web, you'll see ILI9341 TFTs have a bad reputation.  
 I think the reason is that it's very unstable and sensitive to all kind of electornic noise. When it crashes the screen stops responding and become white.  
 So in firmware v0.99 i added some code that check every 0.5s the TFT status, and if it fails twice in a row, the TFT is reinitialized.  
