@@ -33,7 +33,7 @@ The STM32 has a GPIO connected to this pins to switch it on and off (and optiona
 
 **Those TFTs have however some drawbacks**  
 If you search the on the web, you'll see ILI9341 TFTs have a bad reputation.  
-I think the reason is that it's very unstable and sensitive to all kind of electornic noise. When it crashes the screen stops responding and become white.  
+I think the reason is that it's very unstable and sensitive to all kind of electronic noise. When it crashes the screen stops responding and become white.  
 So in firmware v0.99 i added some code that check every 0.5s the TFT status, and if it fails twice in a row, the TFT is reinitialized.  
 
 On the preenfm3s i have, with latest firmware, the display is stable.
