@@ -29,8 +29,9 @@ Here are the components that are worth looking for.
 * **U2** the touch screen chip. No touch screen : no chip.
 
 **A note on Q1**  
-The TFT leds are powered by the LED pin.  
-The STM32 has a GPIO connected to this pins to switch it on and off (and optionally adjust lightness). So it's better if your TFT has a Transistor so that the GPIO does not feed directly the LED but only switch on/off the current that comes from VCC.
+The TFT leds are controlled by the LED pin.  
+The STM32 has a GPIO connected to this pin to switch it on and off (and optionally adjust lightness).  
+So it's better if your TFT PCB has a Transistor so that the GPIO does not feed directly the leds but only switch on/off the current that comes from VCC.
 
 
 **Those TFTs have however some drawbacks**  
