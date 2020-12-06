@@ -26,12 +26,12 @@ Here are the components that are worth looking for.
 * **Q1** transistor that makes use of VCC to power the TFT. 
 * **U2** the touch screen chip. No touch screen : no chip.
 
-**A note on Q1**
+**A note on Q1**  
 The TFT leds are powered by the LED pin.  
 The STM32 has a GPIO connected to this pins to switch it on and off (and optionally adjust lightness). So it's better if your TFT has a Transistor so that the GPIO does not feed directly the LED but only switch on/off the current that comes from VCC.
 
 
-**Those TFTs have however some drawbacks**
+**Those TFTs have however some drawbacks**  
 If you search the on the web, you'll see ILI9341 TFTs have a bad reputation.  
 I think the reason is that it's very unstable and sensitive to all kind of electornic noise. When it crashes the screen stops responding and become white.  
 So in firmware v0.99 i added some code that check every 0.5s the TFT status, and if it fails twice in a row, the TFT is reinitialized.  
