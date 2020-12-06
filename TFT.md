@@ -4,15 +4,17 @@ The preenfm3 uses a cheap color TFT display in 2.8" (or 2.4") inches based on IL
 
 # Chose your TFT
 
+This one works very well with the preenfm3. It can be found under different brand such as HiLetgo on amazon france.  
+
 <img src="TFT/tft.jpg" /> 
 
-I really wanted to use a widely available and cheap display. In addition this one has a buil-in SD card reader which made a perfect candidate.  
+I really wanted to use a widely available and cheap display. In addition this one has a built-in SD card reader which made a perfect candidate.  
 
 So what you can find on ebay/amazon is a set of 3 (or 4) components :
-* The TFT itself (that includes the ILI9341 chip)
-* The red PCB with resistors, capacitors, and a 5v -> 3.3v adaptor...
+* The TFT itself (that includes the ILI9341 chip).
+* The red PCB with resistors, capacitors, and a 5v -> 3.3v adapter. There are several different ones available not all equals.
 * The SD Card socket soldered on the PCB.
-* Optionaly the Touch glass on top of the TFT (in this case the PCB has an aditional chip)
+* Optionally the Touch glass on top of the TFT (in this case the PCB has an additional chip)
 
 The touch layer is not used by the preenfm3, it decreases a bit the contrast, it adds a welcome protection, and it makes the TFT a bit thicker.  
 
@@ -52,5 +54,5 @@ All level meters start moving. Turn off the sound, it's a TFT benchmark not a so
 Monitor the '0' counter in the top left corner. It counts the number of time the preenfm3 needed to reinit your TFT.  
 Keep it running 30 minutes or 1 hour. And check this number at this end.
 If it's 0, you're good.  
-If it's 1, you're also good, the TFT reinitialization does not interupt the audio and midi threads. The consequence is the TFT being white during 1 second.  
+If it's 1, you're also good, the TFT re-initialization does not interrupt the audio and midi threads. The consequence is the TFT being white during 1 second.  
 Report on the forum if you think you have something wrong in this [thread](https://ixox.fr/forum/index.php?topic=69737.0).
