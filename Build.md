@@ -3,6 +3,10 @@
 
 The preenfm3 comes on 2 pre-solder SMD PCBs. Presoldered but you still have to add different components.
 
+**If you plan to put your preenfm3 in a [Van Daal Electronics metal enclosure](https://vandaal-electronics.com/product/preenfm3/), DO NOT follow this guide.  
+The height between the PCBs is not compatible.**  
+Their metal case comes with all the headers, spacers and screws you need.  
+
 ![PCB](https://github.com/Ixox/preenfm3/wiki/build/20200830_144759.jpg)
 
 On the main PCB you need to add different headers, jumbers and solder the audio, midi, usb and dcIn sockets.
