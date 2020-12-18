@@ -80,7 +80,7 @@ dfu-util -a0 -d 0×0483:0xdf11 -D p3_0.3.bin -s 0x8020000
 
 If your preenfm3 already has a firmware, then flashing a new version is easy.
 
-* Remove the SD card and copy the new firmware on it at the root folder.
+* Remove the SD card and copy the new firmware on it in the root folder (in '/' and NOT in /pfm3/).
 * Press the Menu Key (key 7), while switching on the preenfm.
 * you should be now in the pfm3 bootloader mode
 * Select the firmware you want to flash with the + and - Key.
