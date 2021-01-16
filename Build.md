@@ -7,7 +7,7 @@ The preenfm3 comes on 2 pre-solder SMD PCBs. Presoldered but you still have to a
 The height between the PCBs is not compatible.**  
 Their metal case comes with all the headers, spacers and screws you need.  
 
-![PCB](https://github.com/Ixox/preenfm3/wiki/build/20200830_144759.jpg)
+![PCB](https://github.com/Ixox/preenfm3/wiki/build/pfm3_pcbs.jpg)
 
 On the main PCB you need to add different headers, jumbers and solder the audio, midi, usb and dcIn sockets.
 
@@ -145,4 +145,4 @@ So the finished assembled PCBs look like :
 
 And in the 3D printed case :
 
-![3D printed case](https://github.com/Ixox/preenfm3/wiki/build/20200830_144038.jpg)
+![3D printed case](https://github.com/Ixox/preenfm3/wiki/build/pfm3_in_enclosure.jpg)
