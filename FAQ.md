@@ -2,27 +2,27 @@
 **Is preenfm2 still supported ?**
 
 Yes.  
-I’ll continue fixing bugs when they’re found and add new features when they’re not to hard to implement, such as the recent second target per row in the modulation matrix.  
-As of september 2020, if you're after a stable and well finished product, you should with the preenfm2.
+I’ll continue fixing bugs when they’re found and add new features when they’re not to hard to implement and if i have free time - such as the recent second target per row in the modulation matrix.  
+As of September 2020, if you're after a stable and well finished product, you should go with the preenfm2.  
 The R6 PCB associated to a cheap LCD display can make a very affordable power full FM synth.
 
-**Is the preenfm3 fiwmare open source ?**
+**Is the preenfm3 firmware open source ?**
 
 yes.
 
 **Is the preenfm3 open hardware ?**
 
-The main PCB is not. I need to sell PCBs to cover the expenses of all the  prototypes i ordered for the preenfm3.
-The control board is open hardware. So you can customize it adding new buttons, leds, encoders, pot etcc.
-I’ll also provide my version of the enclosure for 3D printing.
+The main PCB is not. I need to sell PCBs to cover the expenses of all the  prototypes i ordered for the preenfm3.  
+The control board is open hardware. So you can customize it adding new buttons, leds, encoders, pot etc...  
+I’ll also provide a version of the enclosure for 3D printing.  
 
 **What are the differences with the preenfm2 ?**
 
-* More powerfull MCU with more memory which allowed me to :
+* More powerful MCU with more memory which allowed me to :
   * increase the number of voices to 16 with 6 operators FM
   * sample frequency is 48Khz vs 42Khz for the preenfm2.
   * The selected effect is now applied per voice and not for the full instrument
-  * 6 independant instruments
+  * 6 independent instruments
 
 * 240×320 pixels color TFT display for better UI and an oscilloscope.
 
@@ -30,11 +30,11 @@ I’ll also provide my version of the enclosure for 3D printing.
 
 * Scala scale per instrument.
 
-* 3 dual channel 24 bits DAC to offer 6 independant audio output.
+* 3 dual channel 24 bits DAC to offer 6 independent audio outputs.
 
-* Mixer section
+* Mixer section (Volume, pan, compressor per instrument)
 
-* Sequencer section : realtime and step sequencer
+* Sequencer section : real-time and step sequencer
 
 
 **Why isn't ```<Add your feature here>``` supported ?**
