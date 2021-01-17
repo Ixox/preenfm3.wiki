@@ -85,9 +85,9 @@ Here is the BOM of the control surface.
 
 ![Control surface BOM](build/20200829_173527.jpg)
 
-Encoders can be clickable or non clickabe.  
-The encoder click is used to quickly select active instrument, but it's optional.
-Encoder click can be usefull, but the click is a bit to hard and there is a bit more resistance when you turn it.  
+Encoders can be clickable or non clickable.  
+The encoder click is used to quickly select active instrument, but it's optional.  
+Encoder click can be useful, but the click is a bit hard and there is a bit more resistance when you turn it.  
 
 * Encoders PEC12R-4220F-S0024 * 6  (PEC12R-4220F-S0012 also work). Replace S0024/S0012 by N0024/N0012 for non clickable encoders. 
 * Switch TL1100F160Q * 13 (12 for he control surface + 1 optional one for the reset button on the back)
@@ -114,12 +114,8 @@ External connections :
 * DcIn socket (like this)
 * A regular size SD card (Not on the picture)
 
- So the finished bootom view of the PCBs look like :
-
+Bottom view of the PCB :  
 ![finished bottom view](build/pfm3_back.jpg)
-
-I made 2 versions of a 3D printed case
-And in the 3D printed case :
 
 # The 3D printed enclosure
 
