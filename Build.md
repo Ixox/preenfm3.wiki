@@ -34,11 +34,11 @@ Here are the spacers, headers and screws you need for [this 3D printed Case](htt
 10. : Will be cut to make some 2 ond 3 pins jumpers
 11. : 2.54mm jumpers
 
-1,2,3, 10 should come with the PCBs. Read the description in the shop to confirm
+(1), (2), (3) and (10) should come with the PCBs you can buy on the shop. Read the description in the shop to confirm
 
 The 2 zl305 (3) must be cut as follow.
 You have to cut on the metal pin to make sure the adjacent pins will remain fixed in the plastic.  
-First cut to get the 2 TFT/SD headers. Make sure
+First cut to get the 2 TFT/SD headers.  
 
 ![zl305 cut 1](build/pfm3_zl305_1.jpg)
 
@@ -46,7 +46,7 @@ Second cut get the 2 control board headers
 ![zl305 cut 2](build/pfm3_zl305_2.jpg)
 
 Make sure the 15 pins TFT header is solder on the important pins.  
-**Only the labeled ones on the PCB are important**, so with the 15 pins header you just cut, it's expected that the right one is empty.  
+**Only the labeled pins on the PCB are important**, so with the 15 pins header you just cut, it's expected that the right one is empty.  
 
 ![zl305 cut 2](build/pfm3_tft_header.jpg)
 
@@ -68,16 +68,16 @@ Here is how to use those spacers :
 
  **Why do we have to use long legs  ?**
 
-The space between the main board and the control board is too small (6mm) to use regular header.  
-So the idea is to use the leg of the long leg header.  Only the legs, the plastic/header part will be cut.
-Once the control board is tightly fixed with the 5 screws, it should be easy to insert the long 2 lead headers in the through the female header of the main board.
+The space between the main board and the control board is too small (6mm) to use regular headers.  
+So the idea is to use the legs of the long leg headers to join the control board to the main board female headers (the plastic/header part will be cut).  
+Once the control board is tightly fixed with the 5 screws, it should be easy to insert the 2 headers through the female header of the main board.
 
 ![Long legs usage](build/pfm3_longlegs1.jpg)
 
 ![Long legs usage](build/pfm3_longlegs2.jpg)
 
-Then you can solder the long legs on top of the control board (it's a bit more difficult then it seems), and cut the header part.  
-(I think you can start cuting the header part, then solder, but i never tried).
+Then, you can solder the long legs on top of the control board (it's a bit more difficult then it seems), and cut the header part.  
+(It can be easier if start cuting the header part, then solder, but i never tried).
 
 # PART 2
 
@@ -101,7 +101,6 @@ In the center of the control board, there is a blue led that is not wired by def
 Picture of the finished control board :
 
 ![Control board](build/pfm3_controlsurface.jpg)
-
 
 # PART 3
 
@@ -133,4 +132,3 @@ If you build your own case or modify the existing one, please share on the forum
 ![3D printed parts](build/pfm3_enclosure_bottom.jpg)  
 
 ![3D printed case](build/pfm3_in_enclosure.jpg)
-
