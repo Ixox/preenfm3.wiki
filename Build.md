@@ -3,62 +3,38 @@
 
 The preenfm3 comes on 2 pre-solder SMD PCBs. Presoldered but you still have to add different components.
 
-**If you plan to put your preenfm3 in a [Van Daal Electronics metal enclosure](https://vandaal-electronics.com/product/preenfm3/), DO NOT follow this guide.  
-The height between the PCBs is not compatible.**  
+**If you plan to put your preenfm3 in a [Van Daal Electronics metal enclosure](https://vandaal-electronics.com/product/preenfm3/), follow their guide.**  
 Their metal case comes with all the headers, spacers and screws you need.  
 
-![PCB](https://github.com/Ixox/preenfm3/wiki/build/pfm3_pcbs.jpg)
+![PCB](build/pfm3_pcbs.jpg)
 
 On the main PCB you need to add different headers, jumbers and solder the audio, midi, usb and dcIn sockets.
 
-On the control board you'll have to solder encoders, and switches
+On the control board you'll have to solder encoders, and switches.
 
 Then every thing must be put into a box.
 
 More information about the components can be found [in the BOM here](https://docs.google.com/spreadsheets/d/1Xt8gQqbJvMSSZ3lOPazCrE3Qu6qT4qbJweNDEm-yr78/edit#gid=1194200605).
 
- 
+# PART 1
 
-## PART 1
+Here are the spacers, headers and screws you need for [this 3D printed Case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure)
 
- 
+![Nuts and screws](build/pfm3_headers.jpg)
 
-![Nuts and screws](https://github.com/Ixox/preenfm3/wiki/build/20200829_172802.jpg)
+1. : Long leg stackable headers 8 pins
+2. (*2): Long leg stackable headers 5 pins (or 6 - 1)
+3. (*2): low profile female header [zl305-20](https://www.tme.eu/fr/details/zl305-20/barres-et-socles-a-broches/ninigi/).
+4. (*2): M3 Hex spacers M/F 20mm * 2 - back bottom legs
+5. (*2): M3 Hex spacers M/F 15mm * 2 - font bottom logs
+6. (*5): M3 Hex spacers M/F 6mm * 5 - between main and control boards
+7. (*4): M3 Hex spacers F/F 14mm (12mm + nut also works) - top legs 
+8. (*13) : M3 6mm screws
+9. (*5) : m3 screws
+10. : Will be cut to make some 2 ond 3 pins jumpers
+11. : 2.54mm jumpers
 
-**Update** : I finaly think it's better to have 5 F/F 12mm spacers and replace the 5 nuts by 5 screws 6mm.  
-So the list is different from what you see on the picture.  
-The following list can be **M2.5** or **M3**
-
-For the First [3D printed Case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure) : 
-* Hex spacers M/F 20mm * 5
-* Hex spacers F/F 20mm * 4
-* Hex spacers F/F 12mm (10mm + nut on the picture)  * 5.
-* Screws 6mm * 9
-
-The second [3D printed Case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure) has an angled top surface so the spacers are a bit different : 
-* Hex spacers M/F 15mm * 2
-* Hex spacers M/F 20mm * 2
-* Hex spacers F/F 20mm * 
-* Hex spacers F/F 12mm (10mm + nut on the picture)  * 5.
-* Screws 6mm * 8
-
-Only one of the above is required.  
-Then all the following : 
-
-Long leg / stackable headers (They sometimes are provided with the PCB)
-
-* 10+ pins for the TFT (can be between 10 and 16)
-* 4 pins for the TFT (6 pins works if you remove manually 2 pins)
-* 8 pins for the control board
-* 5 pins for the control board ((6 pins works if you remove manually 1 pins)
-
-Other headers and jumpers
-
-* 2 pins male header  for the USB ground connection
-* 2 pins male header for the USB 5v connection
-* 2 pins male header for the DCIn 9v connection
-* 3 pins male header for the boot0
-* 4 Jumpers
+1,2,3, 10 should come with the PCBs. Read the description in the shop to confirm
 
 TFT
 
@@ -69,47 +45,39 @@ Some TFT bought on aliexpress have a reported non working SD card reader (bad wi
 I never had any problem from the ones i bought from amazon (search **ILI9341 2.8**)  
 Only 9 pins are used on the bottom header of the TFT (No touch).  
 The Touch is not used by the preenfm3. TFT with touch are a bit thicker and a bit less contrast.  
-But the touch layer makes a good protection.
-
- 
+But the touch layer makes a good protection.  
 
 Here is how to use those spacers :
 
-![Spacer 1](https://github.com/Ixox/preenfm3/wiki/build/20200830_093309.jpg)
+![Spacer 1](build/pfm3_spacers.jpg)
 
-![Spacer 2](https://github.com/Ixox/preenfm3/wiki/build/20200830_102800.jpg)
 
- 
+ **Why do we have to use long legs  ?**
 
- 
+The space between the main board and the control board is too small (6mm) to use regular header.  
+So the idea is to use the leg of the long leg header.  Only the legs, the plastic/header part will be cut.
+Once the control board is tightly fixed with the 5 screws, it should be easy to insert the long 2 lead headers in the through the female header of the main board.
 
-**Why do we have to use long legs / stackable header ?**
+![Long legs usage](build/pfm3_longlegs1.jpg)
 
-The main PCB to Control board distance is too long for regular header (a bit too long).
+![Long legs usage](build/pfm3_longlegs2.jpg)
 
-The TFT is much nicer when close to the enclosure surface, so the main PCB to TFT distance is too long for regular header.
+Then you can solder the long legs on top of the control board (it's a bit more difficult then it seems), and cut the header part.  
+(I think you can start cuting the header part, then solder, but i never tried).
 
-All long legs have to be soldered after everything is assembled to adjust the space between the start of the plastic and the main PCB.
-For the TFT, the 4 * 20mm hex spacer help knowing which distance is needed. (insert something (~1mm) under the TFT if you need additional protection between your TFT and the final enclosure)
-
-Make sure you solder with one header at least the 9 pins that have a reference on the preenfm3 PCB. So you need a 10+ pins long leg header.
-Other pins are not used but can be solder without any problem.
-
-![TFT](https://github.com/Ixox/preenfm3/wiki/build/20200829_163843.jpg)
-
-For the control board, the need is more subtile. But the long legs help to get a nice soldering.
-
-![Control board](https://github.com/Ixox/preenfm3/wiki/build/20200829_164553.jpg)
-
-## PART 2
+# PART 2
 
 Here is the BOM of the control surface.
 
-![Control surface BOM](https://github.com/Ixox/preenfm3/wiki/build/20200829_173527.jpg)
+![Control surface BOM](build/20200829_173527.jpg)
 
-* Encoders PEC12R-4220F-N0024 * 6  (PEC12R-4220F-N0012 also work)
+Encoders can be clickable or non clickabe.  
+The encoder click is used to quickly select active instrument, but it's optional.
+Encoder click can be usefull, but the click is a bit to hard and there is a bit more resistance when you turn it.  
+
+* Encoders PEC12R-4220F-S0024 * 6  (PEC12R-4220F-S0012 also work). Replace S0024/S0012 by N0024/N0012 for non clickable encoders. 
 * Switch TL1100F160Q * 13 (12 for he control surface + 1 optional one for the reset button on the back)
-* Any knobs that fits the encoders
+* Any knobs that fits the encoders (D shaft). The ones on the picture are [these ones](https://www.thonk.co.uk/shop/1900h-d/)
 * e-switch serie 5j *12 (choose your color)
 
 No particular instruction to solder this components. Just put them on the correct side of the control board.  
@@ -118,15 +86,14 @@ In the center of the control board, there is a blue led that is not wired by def
 
 Picture of the finished control board :
 
-![Control board](https://github.com/Ixox/preenfm3/wiki/build/20200830_141007.jpg)
+![Control board](build/pfm3_controlsurface.jpg)
 
- 
 
-## PART 3
+# PART 3
 
 External connections :
 
-![External connections](https://github.com/Ixox/preenfm3/wiki/build/20200830_141356.jpg)
+![External connections](build/20200830_141356.jpg)
 
 * Din 5 PCB mount midi jack * 2 (height<20mm see BOM or use a wire cuter)
 * Neutrik NRJ4HH * 6 (audio jack)
@@ -134,15 +101,22 @@ External connections :
 * DcIn socket (like this)
 * A regular size SD card (Not on the picture)
 
- 
+ So the finished bootom view of the PCBs look like :
 
-So the finished assembled PCBs look like :
+![finished bottom view](build/pfm3_back.jpg)
 
-![finished PCB 1](https://github.com/Ixox/preenfm3/wiki/build/20200830_141446.jpg)
-
-![finished PCB 2](https://github.com/Ixox/preenfm3/wiki/build/20200830_141454.jpg)
-
-
+I made 2 versions of a 3D printed case
 And in the 3D printed case :
 
-![3D printed case](https://github.com/Ixox/preenfm3/wiki/build/pfm3_in_enclosure.jpg)
+# The 3D printed enclosure
+
+There are 2 versions of the 3D printed case but i would suggest [this one](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCaseB).  
+If you build your own case or modify the existing one, please share on the forum. Thanks :) 
+
+
+![3D printed parts](build/pfm3_enclosure_parts.jpg)  
+
+![3D printed parts](build/pfm3_enclosure_bottom.jpg)  
+
+![3D printed case](build/pfm3_in_enclosure.jpg)
+
