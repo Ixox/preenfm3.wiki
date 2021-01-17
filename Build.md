@@ -36,6 +36,20 @@ Here are the spacers, headers and screws you need for [this 3D printed Case](htt
 
 1,2,3, 10 should come with the PCBs. Read the description in the shop to confirm
 
+The 2 zl305 (3) must be cut as follow.
+You have to cut on the metal pin to make sure the adjacent pins will remain fixed in the plastic.  
+First cut to get the 2 TFT/SD headers. Make sure
+
+![zl305 cut 1](build/pfm3_zl305_1.jpg)
+
+Second cut get the 2 control board headers  
+![zl305 cut 2](build/pfm3_zl305_2.jpg)
+
+Make sure the 15 pins TFT header is solder on the important pins.  
+**Only the labeled ones on the PCB are important**, so with the 15 pins header you just cut, it's expected that the right one is empty.  
+
+![zl305 cut 2](build/pfm3_tft_header.jpg)
+
 TFT
 
 * 2.8" ili9341 TFT
