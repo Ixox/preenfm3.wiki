@@ -68,20 +68,6 @@ The Touch is not used by the preenfm3. TFT with touch are a bit thicker and a bi
 But the touch layer makes a good protection.  
 
 
-## Why do we have to use long legs  ?
-
-The space between the main board and the control board is too small (6mm) to use regular headers.  
-So the idea is to use the legs of the long leg headers to join the control board to the main board female headers (the plastic/header part will be cut).  
-Once the control board is tightly fixed with the 5 screws, it should be easy to insert the 2 headers through the female header of the main board.
-
-![Long legs usage](build/pfm3_longlegs1.jpg)
-
-![Long legs usage](build/pfm3_longlegs2.jpg)
-
-Then, you can solder the long legs on top of the control board (it's a bit more difficult then it seems), and cut the header part.  
-(It can be easier if start cuting the header part, then solder, but i never tried).
-
-
 ## What are all those jumpers ?
 
 In some batches, 5v and SWD contains presoldered male headers that allowed me to flash the firmware before shipping.  
@@ -148,6 +134,20 @@ Encoder click can be useful, but the click is a bit hard and there is a bit more
 No particular instruction to solder this components. Just put them on the correct side of the control board.  
 
 In the center of the control board, there is a blue led that is not wired by default. You have to solder the "led" bridge. Then the led will blink in sync with the sync beat or with any external midi clock.  
+
+**Control board / Main board connection**
+
+The space between the main board and the control board is too small (6mm) to use regular headers.  
+So the idea is to use the legs of the long leg headers to join the control board to the main board female headers (the plastic/header part will be cut).  
+Once the control board is tightly fixed with the 5 screws, it should be easy to insert the 2 headers through the female header of the main board.
+
+![Long legs usage](build/pfm3_longlegs1.jpg)
+
+![Long legs usage](build/pfm3_longlegs2.jpg)
+
+Then, you can solder the long legs on top of the control board (it's a bit more difficult then it seems), and cut the header part.  
+(It can be easier if start cuting the header part, then solder, but i never tried).
+
 
 Picture of the finished control board :
 
