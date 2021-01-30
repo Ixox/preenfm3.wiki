@@ -50,23 +50,25 @@ Make sure the 15 pins TFT header is solder on the important pins.
 
 ![zl305 cut 2](build/pfm3_tft_header.jpg)
 
-TFT
-
-* 2.8" ili9341 TFT
-It should look like [this](http://www.lcdwiki.com/2.8inch_SPI_Module_ILI9341_SKU:MSP2807).  
-Look the "2.8 TFT SPI 240x320 v1.1" (or v1.2) on the PCB and double check the dimension.  
-Some TFT bought on aliexpress have a reported non working SD card reader (bad wiring) and bad dimension.
-I never had any problem from the ones i bought from amazon (search **ILI9341 2.8**)  
-Only 9 pins are used on the bottom header of the TFT (No touch).  
-The Touch is not used by the preenfm3. TFT with touch are a bit thicker and a bit less contrast.  
-But the touch layer makes a good protection.  
-
 Here is how to use those spacers :
 
 ![Spacer 1](build/pfm3_spacers.jpg)
 
 
- **Why do we have to use long legs  ?**
+
+# TFT
+
+2.8" ili9341 TFT ([dedicated TFT wiki here](https://github.com/Ixox/preenfm3/wiki/TFT))
+It should look like [this](http://www.lcdwiki.com/2.8inch_SPI_Module_ILI9341_SKU:MSP2807).  
+Look the "2.8 TFT SPI 240x320 v1.1" (or v1.2) on the PCB and double check the dimension.  
+Some TFT bought on aliexpress have a reported non working SD card reader (bad wiring) and bad dimension.  
+I never had any problem from the ones i bought from amazon (search **ILI9341 2.8**)  
+Only 9 pins are used on the bottom header of the TFT (No touch).  
+The Touch is not used by the preenfm3. TFT with touch are a bit thicker and a bit less contrast.  
+But the touch layer makes a good protection.  
+
+
+## Why do we have to use long legs  ?
 
 The space between the main board and the control board is too small (6mm) to use regular headers.  
 So the idea is to use the legs of the long leg headers to join the control board to the main board female headers (the plastic/header part will be cut).  
@@ -78,6 +80,39 @@ Once the control board is tightly fixed with the 5 screws, it should be easy to 
 
 Then, you can solder the long legs on top of the control board (it's a bit more difficult then it seems), and cut the header part.  
 (It can be easier if start cuting the header part, then solder, but i never tried).
+
+
+## What are all those jumpers ?
+
+In some batches, 5v and SWD contains presoldered male headers that allowed me to flash the firmware before shipping.  
+You shouldn't have to use. 
+
+* **DCin**  
+  Must be shorted to power the preenfm3 from the a 9V (center positive) power supply.  
+  The goal of this jumper is to allow you to insert a switch to turn on/off your preenfm if you wish.  
+
+* **USB**  
+  After some experiment, **Gnd** must be shorted in any case, so you can short it with a resistor leg or any metal wire.  
+  **5v** don't short this jumper if you plan to power the preenfm with DCin as it will join two different 5v reference. Short it to power from the preenfm from USB.  
+
+* **Boot0**  
+  Must be in pfm3 mode (shorted to Gnd) most of the time.  
+  DFU mode is used in some stuation to reflash the bootloader. Thanks to this jumper, the preenfm3 cannot be bricked whatever bad flashing you make.  
+
+* **TFT VCC**  
+  Select 5V in most situation.  
+  If you don't trust the tiny 3.3v convertor on your TFT PCB you can short the J1 jumper that most of them provide to make them powered by 3.3v.  
+  Once you modified the TFT PCB, you can select 3.3V here and the 5.0v/3.3v conversion will be done on the pfm3 PCB with a higher quality 3.3v regulator.  
+
+* **Aux Vcc / 1.2 to Aux**  
+  The preenfm3 provide an auxiliary out for output 1&2.  
+  It's unplugged by default, but it you short those 3 jumpers, you'll be able to plug a headphone (a headphone amplifier would be better) to the left Aux 3 pins.  
+
+. **TftLed**  
+  May be used in rare situation. Provide a 3.3v to the TFT LEDs from the 3.3v regulator instead of from a MCU GPIO.  
+  Must be shorted at the same time the tiny resistor just bellow is removed.  
+  Can be usefull if you have a dim TFT without transistor.  
+  Ask on the forum before doing that.  
 
 # PART 2
 
