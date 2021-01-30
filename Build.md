@@ -116,6 +116,22 @@ You shouldn't have to use.
 
 # PART 2
 
+External connections :
+
+![External connections](build/20200830_141356.jpg)
+
+* Din 5 PCB mount midi jack * 2 (height<20mm see BOM or use a wire cuter)
+* Neutrik NRJ4HH * 6 (audio jack)
+* Usb Type B PCB sock (like this)
+* DcIn socket (like this)
+* A regular size SD card (Not on the picture)
+
+Bottom view of the PCB :  
+![finished bottom view](build/pfm3_back.jpg)
+
+
+# PART 3
+
 Here is the BOM of the control surface.
 
 ![Control surface BOM](build/20200829_173527.jpg)
@@ -137,22 +153,9 @@ Picture of the finished control board :
 
 ![Control board](build/pfm3_controlsurface.jpg)
 
-# PART 3
 
-External connections :
 
-![External connections](build/20200830_141356.jpg)
-
-* Din 5 PCB mount midi jack * 2 (height<20mm see BOM or use a wire cuter)
-* Neutrik NRJ4HH * 6 (audio jack)
-* Usb Type B PCB sock (like this)
-* DcIn socket (like this)
-* A regular size SD card (Not on the picture)
-
-Bottom view of the PCB :  
-![finished bottom view](build/pfm3_back.jpg)
-
-# The 3D printed enclosure
+# Part 4 / The 3D printed enclosure
 
 There are 2 versions of the 3D printed case but i would suggest [this one](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCaseB).  
 If you build your own case or modify the existing one, please share on the forum. Thanks :) 
