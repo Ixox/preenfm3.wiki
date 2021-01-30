@@ -11,3 +11,4 @@
   * [Editor](https://github.com/Ixox/preenfm3/wiki/The-Editor)
   * [Sequencer](https://github.com/Ixox/preenfm3/wiki/The-Sequencer)
   * [Menu](https://github.com/Ixox/preenfm3/wiki/The-Menu)
+  * [The PC/Mac editor](https://github.com/Ixox/preenfm2Controller)
