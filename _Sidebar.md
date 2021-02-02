@@ -15,4 +15,4 @@
   * [Midi](https://ixox.fr/preenfm2/preenfm/midi/)
 * External link
   * [Buy](https://ixox.fr/shop/)
-  * [Forum](https://ixox.fr/forum/index.php?board=8.0
+  * [Forum](https://ixox.fr/forum/index.php?board=8.0)
