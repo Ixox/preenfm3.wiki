@@ -1,10 +1,10 @@
+**I'm looking for a DX7 emulation, should i build a preenfm3 ?**
 
-**Is preenfm2 still supported ?**
+Short answer : No.
 
-Yes.  
-I’ll continue fixing bugs when they’re found and add new features when they’re not to hard to implement and if i have free time - such as the recent second target per row in the modulation matrix.  
-As of September 2020, if you're after a stable and well finished product, you should go with the preenfm2.  
-The R6 PCB associated to a cheap LCD display can make a very affordable power full FM synth.
+The preenfm can read DX7 file but the emulation is not great. The internal engine is very different.    
+Don't buy it if you're after a DX7 sound.  
+But if you're after a powerfull polyphonic FM synth with a flexible 12 rows modulation matrix and lots of LFO, a graphical display and a clear animated user interface : Go :)
 
 **Is the preenfm3 firmware open source ?**
 
@@ -23,6 +23,8 @@ I’ll also provide a version of the enclosure for 3D printing.
   * sample frequency is 48Khz vs 42Khz for the preenfm2.
   * The selected effect is now applied per voice and not for the full instrument
   * 6 independent instruments
+
+* Unison mode (will be ported to the preenfm2 when i have free time).
 
 * 240×320 pixels color TFT display for better UI and an oscilloscope.
 
