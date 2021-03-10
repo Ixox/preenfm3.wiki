@@ -33,28 +33,3 @@ The TFT leds are controlled by the LED pin.
 The STM32 has a GPIO connected to this pin to switch it on and off (and optionally adjust lightness).  
 So it's better if your TFT PCB has a Transistor so that the GPIO does not feed directly the leds but only switch on/off the current that comes from VCC.
 
-
-**Those TFTs have however some drawbacks**  
-If you search the on the web, you'll see ILI9341 TFTs have a bad reputation.  
-I think the reason is that it's very unstable and sensitive to all kind of electronic noise. When it crashes the screen stops responding and become white.  
-So in firmware v0.99 i added some code that check every 0.5s the TFT status, and if it fails twice in a row, the TFT is reinitialized.  
-
-On the preenfm3s i have, with latest firmware, the display is stable.
-
-
-# TFT stability test
-
-With firmware v0.99 you can test your TFT stability. 
-
-<img src="TFT/tft-test.jpg" width="400px" /> 
-
-First, on your SD card, backup your 2 default files : the mixer file that is loaded when you turn on your pfm3 (/pfm3/MIX.DFL) and the sequencer one (/pfm3/SEQ.DFL).  
-Then copy those default [MIX](https://github.com/Ixox/preenfm3/wiki/TFT/MIX.DFL) and [SEQ](https://github.com/Ixox/preenfm3/wiki/TFT/SEQ.DFL) on your SD (backup yours first).  
-Turn on your preenfm3 and check in **MENU > Config** that **TFT Reinit** is set to Auto.  
-Then go in the SEQ and start playing the sequence.  
-All level meters start moving. Turn off the sound, it's a TFT benchmark not a sound test ;)  
-Monitor the '0' counter in the top left corner. It counts the number of time the preenfm3 needed to reinit your TFT.  
-Keep it running 30 minutes or 1 hour. And check this number at this end.
-If it's 0, you're good.  
-If it's 1, you're also good, the TFT re-initialization does not interrupt the audio and midi threads. The consequence is the TFT being white during 1 second.  
-Report on the forum if you think you have something wrong in this [thread](https://ixox.fr/forum/index.php?topic=69737.0).
