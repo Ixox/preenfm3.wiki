@@ -1,5 +1,8 @@
 This is a minimal doc for the moment, don't hesistate to [use the forum](http://ixox.fr/forum/index.php?board=8.0) for any questions.
 
+Some old SD card does not work at all (error #6), all recent cards i tried worked without problem : Sandisk 16Go standard and Ultra work great and cand be found for around 6 Euros.
+
+If you have problems, make sure you format it with FAT32 filesystem with the [the official SD formater](https://www.sdcard.org/downloads/formatter/).  
 Your SD card must contains a **/pfm3** folder.  
 Download the pfm3_SD.zip file attached to the [v0.105 release here](https://github.com/Ixox/preenfm3/releases/), and extract files on the SD card.  
 
