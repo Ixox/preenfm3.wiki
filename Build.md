@@ -30,8 +30,8 @@ Here are the spacers, headers and screws you need for [this 3D printed Case](htt
 6. (*5): M3 Hex spacers M/F 6mm * 5 - between main and control boards
 7. (*4): M3 Hex spacers F/F 14mm (12mm + nut also works) - top legs 
 8. (*13) : M3 6mm screws (It's better if 5 of the 13 are 4mm to screw the control board).
-9. (*5) : m3 screws
-10. : Will be cut to make some 2 ond 3 pins jumpers
+9. (*5) : M3 nuts
+10. : Will be cut to make some 2 and 3 pins jumpers
 11. : 2.54mm jumpers
 
 (1), (2), (3) and (10) should come with the PCBs you can buy on the shop. Read the description in the shop to confirm
