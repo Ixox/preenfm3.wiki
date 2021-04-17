@@ -1,6 +1,13 @@
 
 
-# Case
+# 3D printed + PCB for top surface 
+
+All files for this enclosure are here :  
+https://github.com/Ixox/preenfm3/tree/master/hardware/3DCasePCB/
+
+<img src="https://github.com/Ixox/preenfm3/raw/master/hardware/3DCasePCB/pfm3_PCBCase.jpg" width="800" />
+
+# 100% 3D printed Case
 
 The 3D Fusion project as well as the 4 STL files are available [in the git repo here](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCaseB).  
 
