@@ -1,7 +1,7 @@
 * [FAQ](https://github.com/Ixox/preenfm3/wiki/FAQ)
 * Build
   * [PCB / BOM](https://github.com/Ixox/preenfm3/wiki/Build) - ([Old thicker version](https://github.com/Ixox/preenfm3/wiki/Build_Old))
-  * [3D printed case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure)
+  * [Cases](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure)
   * [Flash the firmware](https://github.com/Ixox/preenfm3/wiki/Flash)
   * [The TFT](https://github.com/Ixox/preenfm3/wiki/TFT)
   * [SD card](https://github.com/Ixox/preenfm3/wiki/SD-card)
