@@ -1,6 +1,6 @@
 * [FAQ](https://github.com/Ixox/preenfm3/wiki/FAQ)
 * Build
-  * [PCB / BOM](https://github.com/Ixox/preenfm3/wiki/Build) - ([Old thicker version](https://github.com/Ixox/preenfm3/wiki/Build_Old))
+  * [Instructions and BOM](https://github.com/Ixox/preenfm3/wiki/Build) - ([Old thicker version](https://github.com/Ixox/preenfm3/wiki/Build_Old))
   * [Cases](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure)
   * [Flash the firmware](https://github.com/Ixox/preenfm3/wiki/Flash)
   * [The TFT](https://github.com/Ixox/preenfm3/wiki/TFT)

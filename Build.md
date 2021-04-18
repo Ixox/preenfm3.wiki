@@ -18,7 +18,8 @@ More information about the components can be found [in the BOM here](https://doc
 
 # PART 1
 
-Here are the spacers, headers and screws you need for [this 3D printed Case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure)
+Here are the spacers, headers and screws you need for [this 3D printed Case](https://github.com/Ixox/preenfm3/wiki/3D-Printing-Enclosure)  
+This list is the same for the hybrid [PCB/3DPrinted case](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCasePCB)
 
 ![Nuts and screws](build/pfm3_headers.jpg)
 
@@ -112,8 +113,19 @@ External connections :
 * DcIn socket (like this)
 * A regular size SD card (Not on the picture)
 
+
+
 Bottom view of the PCB :  
 ![finished bottom view](build/pfm3_back.jpg)
+
+
+**April 2021 edit**  
+The latest version of the PCB (1.6) have the DACS on external small board.  
+In this case you have to cut 6 * 4 pins male header to solder those DAC boards to the main PCB.  
+Follow the drawing and check the marked white pin (bottom left on the main PCB) to solder them in the correct position.  
+![External Dacs](build/SolderedDacs1.jpg)
+
+
 
 
 # PART 3
@@ -157,7 +169,10 @@ Picture of the finished control board :
 
 # Part 4 / The 3D printed enclosure
 
-There are 2 versions of the 3D printed case but i would suggest [this one](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCaseB).  
+**Edit April 2021** : There's a new hybrid (PCB + 3D printed case) available to give a nicer finish enclosure. [information here](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCasePCB).
+
+Here is the 100% 3D printed case.
+
 If you build your own case or modify the existing one, please share on the forum. Thanks :) 
 
 
