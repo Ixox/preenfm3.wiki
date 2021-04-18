@@ -68,6 +68,8 @@ Only 9 pins are used on the bottom header of the TFT (No touch).
 The Touch is not used by the preenfm3. TFT with touch are a bit thicker and a bit less contrast.  
 But the touch layer makes a good protection.  
 
+**If your SD card does not work, try first to resolder the SD card socket on the TFT PCB.** This problem happened to several builders.
+
 
 ## What are all those jumpers ?
 
@@ -120,8 +122,8 @@ Bottom view of the PCB :
 
 
 **April 2021 edit**  
-The latest version of the PCB (1.6) have the DACS on external small board.  
-In this case you have to cut 6 * 4 pins male header to solder those DAC boards to the main PCB.  
+The latest version of the PCB (1.6) have the DACS on external small boards.  
+In this case you have to cut 6 * 4 pins male headers to solder those DAC boards to the main PCB.  
 Follow the drawing and check the marked white pin (bottom left on the main PCB) to solder them in the correct position.  
 ![External Dacs](build/SolderedDacs1.jpg)
 
