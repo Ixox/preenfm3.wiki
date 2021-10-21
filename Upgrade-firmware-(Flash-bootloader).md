@@ -1,12 +1,25 @@
 Firmware and pfm3 bootloader binaries can be downloaded from [the Release section in the github repo](https://github.com/Ixox/preenfm3/releases/).
 
-If you already have a working preenfm3, you can directly go to [Flash the pfm3 firmware](https://github.com/Ixox/preenfm3/wiki/Flash#flash-the-pfm3-firmware) a the bottom of this page. You can use your already flashed bootloader to easily updgrade to the latest firmware.
+If you already have a working preenfm3 (all PCBs that i ship are already flashed), you only need to [Flash the pfm3 firmware](https://github.com/Ixox/preenfm3/wiki/Flash#flash-the-pfm3-firmware). 
 
-Flashing the pfm3 bootloader only needs to be done once. 
-So if your preenfm has never been flashed (that's the case if you just receive the PCBs), follow "Flash the pfm3 bootloader".  
+Flashing the pfm3 bootloader only needs to be done once. In case your firmware has been erased for any reason, follow "Flash the pfm3 bootloader".  
+
+A preenfm3 cannot be bricked. So no stress about that ;)
+
+# Flash the pfm3 firmware
+
+If your preenfm3 already has a firmware (PCBs are shipped already flashed from me), then upgrading to newer (older) version is easy.
+
+* Remove the SD card and copy the new firmware on it in the root folder (in '/' and NOT in /pfm3/). (This can be done from the bootloader without removing the SD card).
+
+* Press the Menu Key (key 7), while switching on the preenfm.
+* you should be now in the pfm3 bootloader mode
+* Select the firmware you want to flash with the + and - Key.
+* Flash by pressing button 1.
+* Reboot
 
 
-# Flash the pfm3 bootloader
+# Flash the pfm3 bootloader (should not be usefull in 99% of the cases)
 
 ## Flash on Windows
 
@@ -76,13 +89,3 @@ Flash the firmware at the adress 0×8020000.  (run install_firmware.cmd from the
 dfu-util -a0 -d 0×0483:0xdf11 -D p3_0.3.bin -s 0x8020000
 ```
 
-# Flash the pfm3 firmware
-
-If your preenfm3 already has a firmware, then flashing a new version is easy.
-
-* Remove the SD card and copy the new firmware on it in the root folder (in '/' and NOT in /pfm3/).
-* Press the Menu Key (key 7), while switching on the preenfm.
-* you should be now in the pfm3 bootloader mode
-* Select the firmware you want to flash with the + and - Key.
-* Flash by pressing button 1.
-* Reboot
