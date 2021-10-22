@@ -6,7 +6,7 @@ The preenfm3 uses a cheap color TFT display in 2.8" (or 2.4") inches based on IL
 
 This one works very well with the preenfm3. It can be found under different brand such as HiLetgo on amazon france.  
 
-!! **AliExpress TFT** : Some TFT sold on aliexpress havewrong SD tracks and do not work. Verify the wiring to the SD card. The first connection should be on the second pin from the TOP. Wrong TFTs have a connection on the first pin !!
+!! **AliExpress TFT** : Some TFT sold on aliexpress have wrong SD tracks and do not work. Verify the wiring to the SD card. The first connection should be on the second pin from the TOP. Wrong TFTs have a connection on the first pin !!
 
 
 <img src="TFT/tft.jpg" /> 
