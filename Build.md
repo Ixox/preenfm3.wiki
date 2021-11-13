@@ -159,9 +159,8 @@ Once the control board is tightly fixed with the 5 screws, it should be easy to 
 
 ![Long legs usage](build/pfm3_longlegs2.jpg)
 
-Then, you can solder the long legs on top of the control board (it's a bit more difficult then it seems), and cut the header part.  
-(It can be easier if start cuting the header part, then solder, but i never tried).
-
+Once fully inserted, you can cut the pins one by one to get rid of the plastic part.  
+Then, verify nothing moved and that the pins are still fully inserted. You can now solder them on the top of the control board.
 
 Picture of the finished control board :
 
