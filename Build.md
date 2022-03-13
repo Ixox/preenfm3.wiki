@@ -110,7 +110,7 @@ External connections :
 ![External connections](build/20200830_141356.jpg)
 
 * Din 5 PCB mount midi jack * 2 (height<20mm see BOM or use a wire cuter)
-* Neutrik NRJ4HH * 6 (audio jack)
+* Neutrik NRJ6HH * 6 (audio jack) : jacks 2,4, 6 can have stereo output when respectively 1,3,5 are not plugged in.
 * Usb Type B PCB sock (like this)
 * DcIn socket (like this)
 * A regular size SD card (Not on the picture)
