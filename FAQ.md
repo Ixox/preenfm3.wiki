@@ -38,6 +38,8 @@ I’ll also provide a version of the enclosure for 3D printing.
 
 * Sequencer section : real-time and step sequencer
 
+* Flexible Global reverb coded by Patrice Vigouroux (Toltekradiation)
+
 
 **Why isn't ```<Add your feature here>``` supported ?**
 
