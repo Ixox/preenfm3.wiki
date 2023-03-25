@@ -175,15 +175,7 @@ Picture of the finished control board :
 
 # Part 4 / The 3D printed enclosure
 
-**Edit April 2021** : There's a new hybrid (PCB + 3D printed case) available to give a nicer finish enclosure. [information here](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCasePCB).
+Hybrid solution (PCB + 3D printed case) : [information here](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCasePCB).
 
-Here is the 100% 3D printed case.
+100% 3D printed case:  [information here](https://github.com/Ixox/preenfm3/tree/master/hardware/3DCaseB).
 
-If you build your own case or modify the existing one, please share on the forum. Thanks :) 
-
-
-![3D printed parts](build/pfm3_enclosure_parts.jpg)  
-
-![3D printed parts](build/pfm3_enclosure_bottom.jpg)  
-
-![3D printed case](build/pfm3_in_enclosure.jpg)
