@@ -1,5 +1,14 @@
-# The Build
+# PCB v2 - March 2023
 
+As of March 2023, the PCB version is v2 and you'll find some (small) differences.
+* A small switch is pre-soldered instead of the DFU switch
+* A small switch is pre-soldered for the reset button
+* No more auxiliary audio
+* No more 5v-3.3v jumper for the TFT. Always 5v which is what TFT are built for.
+* The PCB to control board connector has been moved ans only has 1 connector of 6 pins for easier build.
+* the control board has been modified. Encoder and buttons are not at the same position.
+
+# The Build
 
 The preenfm3 comes on 2 pre-solder SMD PCBs. Presoldered but you still have to add different components.
 
@@ -23,21 +32,24 @@ This list is the same for the hybrid [PCB/3DPrinted case](https://github.com/Ixo
 
 ![Nuts and screws](build/pfm3_headers.jpg)
 
-1. : Long leg stackable headers 8 pins
-2. (*2): Long leg stackable headers 5 pins (or 6 - 1)
-3. (*2): low profile female header [zl305-20](https://www.tme.eu/fr/details/zl305-20/barres-et-socles-a-broches/ninigi/).
+1. : Long leg stackable headers 8 pins (PCB v2 : not needed
+2. (*2): Long leg stackable headers 5 pins (or 6 - 1) (PCB v2 : 6 pins) 
+3. (*2): low profile female header [zl305-20](https://www.tme.eu/fr/details/zl305-20/barres-et-socles-a-broches/ninigi/). 
 4. (*2): M3 Hex spacers M/F 20mm * 2 - back bottom legs
 5. (*2): M3 Hex spacers M/F 15mm * 2 - font bottom logs
 6. (*5): M3 Hex spacers M/F 6mm * 5 - between main and control boards
 7. (*4): M3 Hex spacers F/F 14mm (12mm + nut also works) - top legs 
 8. (*13) : M3 6mm screws (It's better if 5 of the 13 are 4mm to screw the control board).
 9. (*5) : M3 nuts
-10. : Will be cut to make some 2 and 3 pins jumpers
-11. : 2.54mm jumpers
+10. : Will be cut to make some 2 and 3 pins jumpers (PCB v2 : 2 * 2 pins only)
+11. : 2.54mm jumpers (PCB v2 : 2 jumpers)
 
 (1), (2), (3) and (10) should come with the PCBs you can buy on the shop. Read the description in the shop to confirm
 
-The 2 zl305 (3) must be cut as follow.
+**PCB V2** : For the TFT : 15 + 4 pins.  
+For the control board : 6 pins
+
+**PCB V1** : The 2 zl305 (3) must be cut as follow.
 You have to cut on the metal pin to make sure the adjacent pins will remain fixed in the plastic.  
 First cut to get the 2 TFT/SD headers.  
 
@@ -84,24 +96,15 @@ You shouldn't have to use.
   After some experiment, **Gnd** must be shorted in any case, so you can short it with a resistor leg or any metal wire.  
   **5v** don't short this jumper if you plan to power the preenfm with DCin as it will join two different 5v reference. Short it to power from the preenfm from USB.  
 
-* **Boot0**  
+* **Boot0**  (PCB v2 : presoldered switch)
   Must be in pfm3 mode (shorted to Gnd) most of the time.  
   DFU mode is used in some stuation to reflash the bootloader. Thanks to this jumper, the preenfm3 cannot be bricked whatever bad flashing you make.  
 
-* **TFT VCC**  
+* **TFT VCC**  (Not available on PCB v2)
   Select 5V in most situation.  
   If you don't trust the tiny 3.3v convertor on your TFT PCB you can short the J1 jumper that most of them provide to make them powered by 3.3v.  
   Once you modified the TFT PCB, you can select 3.3V here and the 5.0v/3.3v conversion will be done on the pfm3 PCB with a higher quality 3.3v regulator.  
 
-* **Aux Vcc / 1.2 to Aux**  
-  The preenfm3 provide an auxiliary out for output 1&2.  
-  It's unplugged by default, but it you short those 3 jumpers, you'll be able to plug a headphone (a headphone amplifier would be better) to the left Aux 3 pins.  
-
-. **TftLed**  
-  May be used in rare situation. Provide a 3.3v to the TFT LEDs from the 3.3v regulator instead of from a MCU GPIO.  
-  Must be shorted at the same time the tiny resistor just bellow is removed.  
-  Can be usefull if you have a dim TFT without transistor.  
-  Ask on the forum before doing that.  
 
 # PART 2
 
@@ -150,6 +153,8 @@ No particular instruction to solder this components. Just put them on the correc
 In the center of the control board, there is a blue led that is not wired by default. You have to solder the "led" bridge. Then the led will blink in sync with the sync beat or with any external midi clock.  
 
 **Control board / Main board connection**
+
+**PCB V2** : the connector is a single 6 pins. It has also been moved at the bottom of the PCB for easier mount.
 
 The space between the main board and the control board is too small (6mm) to use regular headers.  
 So the idea is to use the legs of the long leg headers to join the control board to the main board female headers (the plastic/header part will be cut).  
